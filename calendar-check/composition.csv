@@ -1,0 +1,17 @@
+variable,shuffle,observed_pct,median_pct,p95_pct,upper_tail,sample
+age,pooled,0.15055,0.16739,0.32541,0.59300,all
+edu,pooled,0.45736,0.17042,0.32450,0.00350,all
+prevearn,pooled,1.05014,0.17010,0.33426,0.00050,all
+mean_of_three,pooled,0.55268,0.17955,0.26144,0.00050,all
+age,within_site,0.15055,0.18059,0.33916,0.65950,all
+edu,within_site,0.45736,0.33407,0.57308,0.19450,all
+prevearn,within_site,1.05014,0.27602,0.48419,0.00050,all
+mean_of_three,within_site,0.55268,0.27123,0.38575,0.00050,all
+age,pooled,0.36743,0.32770,0.61331,0.38550,all_months
+edu,pooled,0.44911,0.32088,0.62317,0.21900,all_months
+prevearn,pooled,1.30159,0.31804,0.59457,0.00050,all_months
+mean_of_three,pooled,0.70604,0.33581,0.48851,0.00050,all_months
+age,within_site,0.36743,0.32322,0.62389,0.38500,all_months
+edu,within_site,0.44911,0.49005,0.85399,0.57700,all_months
+prevearn,within_site,1.30159,0.41342,0.75801,0.00100,all_months
+mean_of_three,within_site,0.70604,0.42242,0.61068,0.00800,all_months

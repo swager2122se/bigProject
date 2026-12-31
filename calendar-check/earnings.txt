@@ -1,0 +1,8 @@
+1988 training IDs = 3650
+Offers = 2430
+Controls = 1220
+Mean difference = 1474.37
+SE = 579.89
+95% normal interval = [337.78, 2610.96]
+Month interactions, adjusted=False, Wald chi2(11) = 6.600, p = 0.8305
+Month interactions, adjusted=True, Wald chi2(11) = 6.397, p = 0.8456
